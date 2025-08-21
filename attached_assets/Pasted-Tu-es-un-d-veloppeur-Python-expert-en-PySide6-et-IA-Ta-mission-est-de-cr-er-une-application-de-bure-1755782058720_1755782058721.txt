@@ -1,0 +1,147 @@
+Tu es un développeur Python expert en PySide6 et IA.
+Ta mission est de créer une application de bureau complète, moderne et sans bugs appelée CVGenius Pro.
+Cette application doit être offline (pas besoin d’Internet), mais aussi extensible avec une logique intelligente d’IA pour automatiser la génération, l’édition et la personnalisation de CV.
+
+🎯 Objectif
+
+Permettre à un utilisateur de :
+
+Générer automatiquement un CV professionnel à partir d’un texte brut ou d’un fichier (Word, PDF, TXT).
+
+Remplir manuellement toutes les informations via une interface ergonomique.
+
+Modifier et personnaliser facilement son CV (mise en page, design, sections).
+
+Exporter en DOCX, PDF, LaTeX ou même JSON/Markdown pour les devs.
+
+Sauvegarder & charger des profils multiples (plusieurs CV par utilisateur).
+
+Utiliser des modèles professionnels (templates modernes prêts à l’emploi).
+
+Configurer l’application (panneau de configuration complet).
+
+⚙️ Fonctionnalités principales
+📝 Gestion des données utilisateur
+
+Informations personnelles (nom, email, téléphone, réseaux sociaux).
+
+Résumé / pitch professionnel.
+
+Expériences professionnelles (titre, entreprise, dates, description, missions).
+
+Éducation et diplômes.
+
+Compétences techniques (avec niveau).
+
+Compétences soft skills.
+
+Projets réalisés (optionnel).
+
+Langues parlées.
+
+🤖 Mode Automatique (IA)
+
+Parser du texte brut ou un fichier Word/PDF pour extraire automatiquement les infos du CV.
+
+Remplissage automatique des sections CVData.
+
+Correction orthographique et reformulation professionnelle des descriptions.
+
+Suggestions intelligentes de mots-clés selon le métier visé.
+
+Génération d’un résumé (profil pro) optimisé.
+
+Classement automatique des expériences de la plus récente à la plus ancienne.
+
+✍️ Mode Manuel
+
+Formulaire complet avec onglets pour remplir chaque section (Contact, Expériences, Compétences, Formation, etc.).
+
+Boutons Ajouter / Supprimer / Modifier des éléments.
+
+Drag & drop pour réorganiser les expériences et formations.
+
+Champs pré-remplis avec suggestions automatiques.
+
+🎨 Personnalisation du CV
+
+Choix de thèmes modernes (templates intégrés type Canva/Novoresume).
+
+Gestion des polices et couleurs.
+
+Ajout de sections personnalisées (exemple : "Publications", "Certifications").
+
+Aperçu en direct (live preview).
+
+📂 Import / Export
+
+Import depuis DOCX, PDF, JSON.
+
+Export en PDF haute qualité (avec mise en page respectée).
+
+Export en DOCX et LaTeX.
+
+Export en JSON pour réutilisation dans d’autres applis.
+
+Sauvegarde automatique (backup local).
+
+🔧 Panneau de Configuration
+
+Gestion des profils multiples (plusieurs CV sauvegardés).
+
+Paramètres d’IA (style de rédaction, niveau de langage).
+
+Choix du format par défaut (PDF, DOCX, etc.).
+
+Sécurité (mot de passe pour protéger un profil).
+
+Langue de l’interface (FR / EN).
+
+🛠️ Extras avancés
+
+Mode Conseiller : l’IA analyse le CV et donne un score + conseils (ATS friendly).
+
+Mode Job Target : adaptation du CV à une offre d’emploi donnée (mots-clés automatiques).
+
+Calendrier : planification de candidatures.
+
+Suivi des versions : historique des modifications avec rollback.
+
+Cloud sync optionnelle (si activé plus tard).
+
+🖥️ Interface utilisateur (PySide6 + QtModern)
+
+Design moderne et responsive.
+
+Menu principal avec onglets : Accueil | Créer CV | Modifier CV | Templates | Paramètres.
+
+Fenêtre principale divisée en :
+
+Panneau gauche → Navigation entre sections.
+
+Zone centrale → Formulaires / Éditeur.
+
+Panneau droit → Aperçu en direct du CV.
+
+Notifications non-intrusives (succès/erreur).
+
+Mode sombre & clair.
+
+📦 Architecture du projet
+
+main.py → point d’entrée.
+
+ui/ → interfaces utilisateur (fenêtres, widgets).
+
+models/ → dataclasses (ContactInfo, WorkExperience, Education, Skills, etc.).
+
+utils/ → file_handler, pdf_exporter, docx_parser, json_manager, etc.
+
+ai/ → parsing IA, correction et reformulation.
+
+templates/ → fichiers de mise en page CV.
+
+config/ → paramètres et préférences utilisateur.
+
+👉 L’application doit être sans bug, avec un code clair et modulaire, facile à maintenir et enrichir.
+Elle doit être pensée comme un logiciel complet digne d’un produit commercial.

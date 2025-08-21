@@ -1,0 +1,30 @@
+modules = ["python-3.11"]
+[agent]
+expertMode = true
+
+[nix]
+channel = "stable-25_05"
+packages = ["freetype", "glibcLocales", "libxcrypt", "libyaml", "xorg.libX11", "mesa", "xorg.xorgserver", "xorg.libXext", "libGL", "libglvnd", "libxkbcommon", "fontconfig", "zstd"]
+
+[workflows]
+runButton = "Project"
+
+[[workflows.workflow]]
+name = "Project"
+mode = "parallel"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "CVGeniusAI"
+
+[[workflows.workflow]]
+name = "CVGeniusAI"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "pip install PySide6 spacy python-docx docx2txt reportlab PyYAML && python -m spacy download en_core_web_sm && python main.py"
+
+[workflows.workflow.metadata]
+outputType = "vnc"
