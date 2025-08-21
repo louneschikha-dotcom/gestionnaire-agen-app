@@ -1,0 +1,5 @@
+2025-08-21 15:04:52,265 - ui.widgets.cv_editor_widget - ERROR - Error applying CV changes: 'NoneType' object has no attribute 'contact'
+2025-08-21 15:04:57,735 - ui.widgets.cv_editor_widget - ERROR - Error applying CV changes: 'NoneType' object has no attribute 'contact'
+2025-08-21 15:05:01,688 - core.cv_analyzer - WARNING - English model not found, using basic processing
+2025-08-21 15:05:01,704 - core.cv_analyzer - WARNING - French model not found, using basic processing
+2025-08-21 15:05:01,720 - models.cv_data - INFO - CV data updated from analysis result
